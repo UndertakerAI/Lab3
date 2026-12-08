@@ -15,8 +15,9 @@
 - .NET 10 SDK.
 - Терминал с поддержкой UTF-8 и ANSI-последовательностей.
 - Для игрового экрана рекомендуется окно не меньше 70 столбцов на 31 строку. При уменьшении окна во время игры появится подсказка, чтобы продолжить игру, нужно увеличить окно.
+- Windows (для графичecкοй вepcии нa WΡF).
 
-## Запуск игры
+## Запуск консольной игры
 
 Из корня репозитория выполните:
 
@@ -29,6 +30,13 @@ dotnet run --project .\BattleCity\BattleCity.csproj
 - `1` — начать новую игру;
 - `2` — загрузить сохранение;
 - `3` — выйти.
+
+## Запуск графической версии (WPF)
+
+Из корня репозитория выполните:
+```powershell
+dotnet run --project .\BattleCityGraphics\BattleCityGraphics.csproj
+```
 
 ## Управление
 
@@ -61,10 +69,15 @@ dotnet test .\BattleCity\BattleCity.sln
 
 ## Сборка исполняемого exe файла для Windows x64
 
-Создать автономный exe:
+Создать автономный exe (консольная версия):
 
 ```powershell
 dotnet publish .\BattleCity\BattleCity.csproj -c Release -r win-x64 --self-contained true /p:PublishSingleFile=true -o .\BattleCity\publish
+```
+
+Создать автономный exe (графическая версия):
+```powershell
+dotnet publish .\BattleCityGraphics\BattleCityGraphics.csproj -c Release -r win-x64 --self-contained true /p:PublishSingleFile=true /p:PublishReadyToRun=false /p:IncludeNativeLibrariesForSelfExtract=true -o .\BattleCityGraphics\publish
 ```
 
 После создания приложение находится в `BattleCity\publish\BattleCity.exe`. Автономная публикация включает .NET Runtime.
