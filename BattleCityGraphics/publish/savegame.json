@@ -1,0 +1,286 @@
+{
+  "Field": {
+    "Width": 30,
+    "Height": 20,
+    "BaseX": 15,
+    "BaseY": 18,
+    "Obstacles": [
+      {
+        "X": 14,
+        "Y": 18,
+        "Type": "Brick",
+        "Health": 1,
+        "IsDestroyed": false
+      },
+      {
+        "X": 16,
+        "Y": 18,
+        "Type": "Brick",
+        "Health": 1,
+        "IsDestroyed": false
+      },
+      {
+        "X": 15,
+        "Y": 17,
+        "Type": "Brick",
+        "Health": 1,
+        "IsDestroyed": false
+      },
+      {
+        "X": 5,
+        "Y": 3,
+        "Type": "Brick",
+        "Health": 1,
+        "IsDestroyed": false
+      },
+      {
+        "X": 6,
+        "Y": 3,
+        "Type": "Brick",
+        "Health": 1,
+        "IsDestroyed": false
+      },
+      {
+        "X": 7,
+        "Y": 3,
+        "Type": "Brick",
+        "Health": 1,
+        "IsDestroyed": false
+      },
+      {
+        "X": 20,
+        "Y": 3,
+        "Type": "Steel",
+        "Health": 2147483647,
+        "IsDestroyed": false
+      },
+      {
+        "X": 21,
+        "Y": 3,
+        "Type": "Steel",
+        "Health": 2147483647,
+        "IsDestroyed": false
+      },
+      {
+        "X": 4,
+        "Y": 7,
+        "Type": "Brick",
+        "Health": 1,
+        "IsDestroyed": false
+      },
+      {
+        "X": 5,
+        "Y": 7,
+        "Type": "Brick",
+        "Health": 1,
+        "IsDestroyed": false
+      },
+      {
+        "X": 6,
+        "Y": 7,
+        "Type": "Steel",
+        "Health": 2147483647,
+        "IsDestroyed": false
+      },
+      {
+        "X": 14,
+        "Y": 7,
+        "Type": "Brick",
+        "Health": 1,
+        "IsDestroyed": false
+      },
+      {
+        "X": 15,
+        "Y": 7,
+        "Type": "Brick",
+        "Health": 1,
+        "IsDestroyed": false
+      },
+      {
+        "X": 16,
+        "Y": 7,
+        "Type": "Brick",
+        "Health": 1,
+        "IsDestroyed": false
+      },
+      {
+        "X": 23,
+        "Y": 7,
+        "Type": "Steel",
+        "Health": 2147483647,
+        "IsDestroyed": false
+      },
+      {
+        "X": 24,
+        "Y": 7,
+        "Type": "Brick",
+        "Health": 1,
+        "IsDestroyed": false
+      },
+      {
+        "X": 3,
+        "Y": 12,
+        "Type": "Brick",
+        "Health": 1,
+        "IsDestroyed": false
+      },
+      {
+        "X": 4,
+        "Y": 12,
+        "Type": "Steel",
+        "Health": 2147483647,
+        "IsDestroyed": false
+      },
+      {
+        "X": 5,
+        "Y": 12,
+        "Type": "Brick",
+        "Health": 1,
+        "IsDestroyed": false
+      },
+      {
+        "X": 24,
+        "Y": 12,
+        "Type": "Brick",
+        "Health": 1,
+        "IsDestroyed": false
+      },
+      {
+        "X": 25,
+        "Y": 12,
+        "Type": "Brick",
+        "Health": 1,
+        "IsDestroyed": false
+      },
+      {
+        "X": 26,
+        "Y": 12,
+        "Type": "Steel",
+        "Health": 2147483647,
+        "IsDestroyed": false
+      },
+      {
+        "X": 10,
+        "Y": 5,
+        "Type": "Water",
+        "Health": 2147483647,
+        "IsDestroyed": false
+      },
+      {
+        "X": 11,
+        "Y": 5,
+        "Type": "Water",
+        "Health": 2147483647,
+        "IsDestroyed": false
+      },
+      {
+        "X": 12,
+        "Y": 5,
+        "Type": "Water",
+        "Health": 2147483647,
+        "IsDestroyed": false
+      },
+      {
+        "X": 10,
+        "Y": 6,
+        "Type": "Water",
+        "Health": 2147483647,
+        "IsDestroyed": false
+      },
+      {
+        "X": 11,
+        "Y": 6,
+        "Type": "Water",
+        "Health": 2147483647,
+        "IsDestroyed": false
+      },
+      {
+        "X": 12,
+        "Y": 6,
+        "Type": "Water",
+        "Health": 2147483647,
+        "IsDestroyed": false
+      },
+      {
+        "X": 19,
+        "Y": 14,
+        "Type": "Water",
+        "Health": 2147483647,
+        "IsDestroyed": false
+      },
+      {
+        "X": 20,
+        "Y": 14,
+        "Type": "Water",
+        "Health": 2147483647,
+        "IsDestroyed": false
+      },
+      {
+        "X": 19,
+        "Y": 15,
+        "Type": "Water",
+        "Health": 2147483647,
+        "IsDestroyed": false
+      },
+      {
+        "X": 20,
+        "Y": 15,
+        "Type": "Water",
+        "Health": 2147483647,
+        "IsDestroyed": false
+      }
+    ]
+  },
+  "Player": {
+    "X": 15,
+    "Y": 15,
+    "Direction": 0,
+    "IsPlayer": true,
+    "Health": 3,
+    "MaxHealth": 3,
+    "IsAlive": true,
+    "ShootCooldown": 0
+  },
+  "Enemies": [
+    {
+      "X": 16,
+      "Y": 11,
+      "Direction": 2,
+      "IsPlayer": false,
+      "Health": 1,
+      "MaxHealth": 1,
+      "IsAlive": true,
+      "ShootCooldown": 7
+    },
+    {
+      "X": 13,
+      "Y": 5,
+      "Direction": 1,
+      "IsPlayer": false,
+      "Health": 1,
+      "MaxHealth": 1,
+      "IsAlive": true,
+      "ShootCooldown": 0
+    },
+    {
+      "X": 22,
+      "Y": 3,
+      "Direction": 2,
+      "IsPlayer": false,
+      "Health": 1,
+      "MaxHealth": 1,
+      "IsAlive": true,
+      "ShootCooldown": 0
+    }
+  ],
+  "Bullets": [],
+  "Lives": 2,
+  "Score": 200,
+  "EnemiesDestroyed": 2,
+  "EnemiesSpawned": 5,
+  "TotalEnemies": 6,
+  "TickCounter": 149,
+  "SpawnTimer": 24,
+  "BaseAlive": true,
+  "Status": 0
+}

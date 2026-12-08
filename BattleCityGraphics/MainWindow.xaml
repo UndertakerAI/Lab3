@@ -1,0 +1,84 @@
+<!-- Окно построено на WPF и отвечает за:
+    отрисовку игрового поля, отображение панели состояния, приём ввода с клавиатуры,
+    связку графического интерфейса с игровой логикой классов из лабораторной №3 
+-->
+<Window x:Class="BattleCityGraphics.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Battle City"
+        Width="1000"
+        Height="820"
+        MinWidth="900"
+        MinHeight="760"
+        Background="#111820"
+        Foreground="#F3F4F6"
+        FontFamily="Segoe UI"
+        PreviewKeyDown="Window_PreviewKeyDown">
+        <!-- PreviewKeyDown перехватывает нажатия клавиш до дочерних элементов -->
+    <!-- контейнер окна -->
+    <Grid Margin="18">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="*" />
+            <RowDefinition Height="Auto" />
+        </Grid.RowDefinitions>
+        <!-- DockPanel размещает элементы по краям. LastChildFill="False" —
+             последний элемент не растягивается на всё доступное место -->
+        <DockPanel Grid.Row="0" LastChildFill="False" Margin="0,0,0,14">
+            <!-- Название игры -->
+            <TextBlock DockPanel.Dock="Left"
+                       Text="BATTLE CITY"
+                       FontSize="25"
+                       FontWeight="Bold"
+                       VerticalAlignment="Center"
+                       Margin="0,0,24,0" />
+            <!-- Кнопки управления игрой -->
+            <Button Content="Новая игра" Click="NewGame_Click" Padding="14,8" Margin="0,0,8,0" />
+            <Button Content="Пауза" Click="Pause_Click" Padding="14,8" Margin="0,0,8,0" />
+            <Button Content="Сохранить" Click="Save_Click" Padding="14,8" Margin="0,0,8,0" />
+            <Button Content="Загрузить" Click="Load_Click" Padding="14,8" />
+        </DockPanel>
+
+        <!-- Панель состояния -->
+        <WrapPanel Grid.Row="1" Margin="0,0,0,14" VerticalAlignment="Center">
+            <!-- Каждому TextBlock присвоено x:Name, чтобы код из MainWindow.xaml.cs мог обновлять их через метод UpdateHud() -->
+            <TextBlock x:Name="ScoreText" Margin="0,0,20,0" FontSize="15" />
+            <TextBlock x:Name="LivesText" Margin="0,0,20,0" FontSize="15" />
+            <TextBlock x:Name="HealthText" Margin="0,0,20,0" FontSize="15" />
+            <TextBlock x:Name="EnemiesText" Margin="0,0,20,0" FontSize="15" />
+            <TextBlock x:Name="BaseText" Margin="0,0,20,0" FontSize="15" />
+            <!-- Текущий статус игры -->
+            <TextBlock x:Name="GameStateText" FontSize="15" FontWeight="SemiBold" />
+        </WrapPanel>
+
+         <!-- Игровое поле -->
+        <Border Grid.Row="2"
+                HorizontalAlignment="Center"
+                VerticalAlignment="Center"
+                Padding="8"
+                Background="#080B0F"
+                BorderBrush="#46515E"
+                BorderThickness="1"
+                CornerRadius="4">
+            <!-- UniformGrid — равномерная сетка клеток игрового поля Rows="20" и Columns="30" задают начальные размеры -->
+            <UniformGrid x:Name="BoardGrid"
+                         Width="840"
+                         Height="560"
+                         Rows="20"
+                         Columns="30" />
+        </Border>
+
+        <!-- Подсказки и сообщения -->
+        <DockPanel Grid.Row="3" Margin="0,14,0,0">
+            <TextBlock x:Name="MessageText"
+                       DockPanel.Dock="Right"
+                       Foreground="#8ED6A8"
+                       VerticalAlignment="Center" />
+            <!-- Подсказка по управлению -->
+            <TextBlock Text="Движение: WASD / стрелки    Выстрел: пробел    Пауза: P или Esc    F5: сохранить    F9: загрузить"
+                       Foreground="#B8C2CE"
+                       VerticalAlignment="Center" />
+        </DockPanel>
+    </Grid>
+</Window>
